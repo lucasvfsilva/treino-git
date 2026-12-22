@@ -7,4 +7,4 @@ o git status mostrou a modificação que seria implementada
 
 o git restore volta ao ultimo commit exato, se tivesse feito o comit vazio as consultas antigas estariam nos comits antigos se voce tiver feito
 
-rodei o git log --oneline
+rodei o git log --oneline.
