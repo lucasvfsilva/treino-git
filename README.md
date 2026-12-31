@@ -1,1 +1,1 @@
-# Treino de Git
+# Treino de Git e SQL
